@@ -1,0 +1,16 @@
+:root { --paper: #ecebdd; --card: #f7f6ee; --ink: #1f3347; --accent: #a82e21; --line: #c9c8b8 }
+@media (prefers-color-scheme: dark) { :root { --paper: #17222d; --card: #1f2d3a; --ink: #e8e4d4; --accent: #e0796c; --line: #3a4a59 } }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.75 "Gowun Batang", "Nanum Myeongjo", "Apple SD Gothic Neo", "Malgun Gothic", Georgia, serif; word-break: keep-all; overflow-wrap: break-word }
+main { max-width: 860px; margin: 0 auto; padding: 48px 22px 80px }
+header { display: flex; align-items: center; gap: 18px; border-bottom: 3px double var(--ink); padding-bottom: 22px }
+header img { width: 76px; border-radius: 17px }
+h1 { font-size: 34px; margin: 0; line-height: 1.2 } header p { margin: 4px 0 0 }
+h2 { font-size: 23px; margin: 46px 0 8px } h3 { font-size: 18px; margin: 26px 0 4px }
+img.wide { width: 100%; border: 1px solid var(--line); border-radius: 8px; margin-top: 22px; display: block }
+ul { padding-left: 22px } li { margin: 5px 0 }
+a { color: var(--accent) } a.get { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 6px; margin-top: 8px }
+section[lang=en] { border-top: 1px solid var(--line); margin-top: 60px }
+footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 15px }
+nav { font-size: 15px; margin: 14px 0 0 }
+@media (max-width: 520px) { h1 { font-size: 28px } main { padding-top: 28px } }
