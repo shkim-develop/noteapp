@@ -14,3 +14,15 @@ section[lang=en] { border-top: 1px solid var(--line); margin-top: 60px }
 footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 15px }
 nav { font-size: 15px; margin: 14px 0 0 }
 @media (max-width: 520px) { h1 { font-size: 28px } main { padding-top: 28px } }
+
+/* 움직이는 팔레트. 아이패드 화면처럼 보이게 테두리를 두른다. */
+.hero h2 { font-size: 30px; line-height: 1.3; margin: 34px 0 4px } .hero > p { margin: 0 0 18px }
+#stage { position: relative; width: min(1160px, 100vw - 44px); height: clamp(540px, 76vh, 740px); margin-left: 50%; transform: translateX(-50%); border: 15px solid #15181b; border-radius: 34px; overflow: hidden; cursor: crosshair; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+  background: repeating-linear-gradient(#fdfcf8 0 43px, #d9d8cd 43px 44px); box-shadow: 0 0 0 2px #4a4f53, 0 22px 44px -18px rgb(20 30 40 / .5) }
+#stage.open { touch-action: none; cursor: default }
+#stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block }
+.try { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 18px } .try p { flex: 1 1 320px; margin: 0 }
+button { font: inherit; font-size: 16px; color: var(--ink); background: var(--card); border: 1px solid var(--ink); border-radius: 6px; padding: 8px 18px; min-height: 44px; cursor: pointer }
+#open { background: var(--accent); border-color: var(--accent); color: #fff } :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px }
+@media (prefers-color-scheme: dark) { #open, a.get { color: #17222d } #stage { box-shadow: 0 0 0 2px #59636b, 0 22px 44px -18px #000 } }
+@media (max-width: 520px) { .hero h2 { font-size: 25px } #stage { width: calc(100vw - 24px); height: 600px; border-width: 9px; border-radius: 26px } }

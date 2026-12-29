@@ -5,11 +5,21 @@
 <title>noteapp</title>
 <meta name="description" content="펜으로 쓰는 노트 앱. A note app for writing by hand.">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <main>
 <header><img src="icon.png" alt=""><div><h1>noteapp</h1><p>펜으로 쓰는 노트. 책을 펴 놓고 옆에 필기합니다.</p></div></header>
 <nav><a href="#en" lang="en">English</a> · <a href="privacy.html">개인정보 처리방침</a></nav>
-<img class="wide" src="ipad-beside.jpg" alt="책과 노트를 나란히 편 화면">
+
+<section class="hero" id="palette">
+<h2>꾹 쥐면, 펜 끝에서 펼쳐집니다</h2>
+<p>애플펜슬 프로를 꾹 쥐면 그 자리에서 도구와 색이 펼쳐집니다. 색을 고르고 다시 쓰기 시작하면 저절로 사라집니다.</p>
+<div id="stage" role="img" aria-label="종이 위에서 펜을 쥐자 원형 도구와 색상환이 펼쳐지고, 고른 색으로 꽃을 그리는 모습"><canvas></canvas><canvas></canvas></div>
+<div class="try">
+<p><b>직접 해 보세요.</b> 종이를 꾹 누르면 펼쳐지고, 그으면 써집니다. 색상환은 돌릴 수 있습니다.</p>
+<button id="open" type="button" aria-expanded="false" aria-controls="stage">팔레트 펼치기</button><button id="again" type="button">시범 다시 보기</button>
+</div>
+<noscript><style>#stage, .try { display: none }</style></noscript>
+</section>
 
 <h2>무엇을 하는 앱인가요</h2>
 <ul>
@@ -19,6 +29,7 @@
 <li>노트는 책장에 꽂아 두고, 모든 노트에서 한꺼번에 찾습니다.</li>
 <li>인터넷이 없어도 모든 기능을 쓸 수 있습니다.</li>
 </ul>
+<img class="wide" src="ipad-beside.jpg" alt="책과 노트를 나란히 편 화면">
 <img class="wide" src="ipad-shelf.jpg" alt="책장 화면">
 
 <h2>구글 드라이브는 왜 연결하나요</h2>
@@ -39,6 +50,7 @@
 <h2>What is noteapp?</h2>
 <p>noteapp is a note-taking app for writing by hand. Write with Apple Pencil on iPad, then keep typing on Windows or Mac.</p>
 <ul>
+<li>Squeeze Apple Pencil Pro and a palette of tools and colours opens at its tip. <a href="#palette">Try it here</a>: press and hold on the paper.</li>
 <li>Place text, photos, shapes and layers anywhere on a sheet.</li>
 <li>Write on top of PDF books, or open a book and a note side by side.</li>
 <li>Keep notes on a bookshelf and search all of them at once.</li>
@@ -55,4 +67,6 @@
 </section>
 <footer>문의 Contact: <a href="mailto:shkim.develop@gmail.com">shkim.develop@gmail.com</a></footer>
 </main>
+<script src="palette-data.js"></script>
+<script src="palette.js"></script>
 </html>
